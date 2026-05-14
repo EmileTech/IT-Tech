@@ -1,2 +1,2 @@
 # IT-Tech
-IT te
+IT Technician portfolio showcasing networking, cybersecurity, programming, computer maintenance, ethical hacking, and IT support projects.
